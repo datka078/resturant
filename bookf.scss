@@ -1,0 +1,371 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    p{
+        margin-left:4%;
+        font-family: "Arial Unicode";
+
+        a{
+            text-decoration: none;
+            color: #240D12;
+            &:hover{
+                color: rgb(98, 95, 92);
+            }
+        }
+       
+    }
+   
+.event-page {
+    width: 100%;
+    padding: 45px 25px;
+    background: #eeeae2;
+    color: #30252a;
+
+    // MAIN CARD
+    .event-card {
+        width: 100%;
+        max-width: 1250px;
+        margin: 0 auto;
+        padding: 40px;
+        background: #f8f6ef;
+        border: 1px solid #d8d0c7;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    }
+
+    .event-hero,
+    .about-experience,
+    .reservation-section {
+        width: 100%;
+    }
+
+    // HERO
+    .event-hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 55px;
+        padding-bottom: 70px;
+    }
+
+    .event-image {
+        width: 100%;
+        height: 520px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+    }
+
+    .event-info {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+
+        h1 {
+            max-width: 500px;
+            font-family: Georgia, serif;
+            font-size: 48px;
+            font-weight: 400;
+            line-height: 1.15;
+        }
+    }
+
+    .section-label {
+        font-size: 11px;
+        letter-spacing: 3px;
+        color: #927c70;
+    }
+
+    .event-description {
+        max-width: 480px;
+        font-size: 16px;
+        line-height: 1.8;
+        color: #6b6260;
+    }
+
+    // INFORMATION TABLE
+    .event-details {
+    width: 100%;
+    border-collapse: collapse;
+
+    td {
+        width: 50%;
+        border: 1px solid #ccc;
+        padding: 15px;
+        text-align: center;
+
+        span {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin: 0;
+        }
+    }
+}
+
+    // ABOUT EXPERIENCE
+    .about-experience {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 80px;
+        padding: 65px 0;
+        border-top: 1px solid #d8d0c7;
+    }
+
+    .section-heading {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+    }
+
+    .about-content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #625a56;
+        }
+    }
+
+    // RESERVATION
+    .reservation-section {
+        padding: 60px 0;
+        border-top: 1px solid #d8d0c7;
+
+        > p {
+            margin: 22px 0 25px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #625a56;
+        }
+    }
+
+    .reserve-button {
+        display: inline-block;
+        padding: 14px 30px;
+        background: #381d29;
+        color: #f8f6ef;
+        text-decoration: none;
+        transition: background 0.3s ease;
+
+        &:hover {
+            background: #684653;
+        }
+    }
+
+    // OPENING HOURS
+    .opening-hours {
+        margin: 0 -40px -40px;
+        padding: 45px 40px;
+        background: #381d29;
+        color: #f8f6ef;
+        text-align: center;
+
+        h2 {
+            margin-bottom: 30px;
+            font-family: Georgia, serif;
+            font-size: 34px;
+            font-weight: 400;
+        }
+    }
+
+    .hours-content {
+        max-width: 800px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .hours-item {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        span {
+            font-size: 14px;
+            color: #d4c4c9;
+        }
+
+        p {
+            font-size: 15px;
+        }
+    }
+}
+
+
+// TABLET
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .event-page {
+        padding: 30px 18px;
+
+        .event-card {
+            padding: 30px;
+        }
+
+        .event-hero {
+            gap: 30px;
+        }
+
+        .event-image {
+            height: 420px;
+        }
+
+        .event-info h1 {
+            font-size: 37px;
+        }
+
+        .event-description {
+            font-size: 14px;
+        }
+
+        .detail {
+            min-height: 75px;
+
+            p {
+                font-size: 13px;
+            }
+        }
+
+        .about-experience {
+            gap: 35px;
+        }
+
+        .section-heading h2 {
+            font-size: 34px;
+        }
+
+        .about-content p {
+            font-size: 14px;
+        }
+
+        .opening-hours {
+            margin: 0 -30px -30px;
+        }
+    }
+}
+
+
+// MOBILE
+@media (max-width: 767px) {
+
+    .event-page {
+        padding: 15px 10px;
+
+        .event-card {
+            padding: 18px;
+        }
+
+        .event-hero {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            padding-bottom: 45px;
+        }
+
+        .event-image {
+            height: 230px;
+        }
+
+        .event-info {
+            width: 100%;
+            align-items: center;
+            text-align: center;
+            gap: 17px;
+
+            h1 {
+                font-size: 34px;
+            }
+        }
+
+        .event-description {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .event-details {
+            width: 100%;
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .detail {
+            min-height: 68px;
+            padding: 10px 5px;
+            gap: 6px;
+
+            span {
+                font-size: 11px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+
+        .about-experience {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            padding: 40px 0;
+        }
+
+        .section-heading h2 {
+            font-size: 31px;
+        }
+
+        .about-content p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .reservation-section {
+            padding: 40px 0;
+
+            > p {
+                font-size: 14px;
+            }
+        }
+
+        .opening-hours {
+            margin: 0 -18px -18px;
+            padding: 35px 20px;
+
+            h2 {
+                font-size: 28px;
+            }
+        }
+
+        .hours-content {
+            grid-template-columns: 1fr;
+            gap: 22px;
+        }
+
+        .hours-item p {
+            font-size: 14px;
+        }
+    }
+}
+
+
+
+}

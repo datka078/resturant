@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@keyframes appear{
+    from{
+        opacity: 0.1;
+        width: 20px;
+        height: 20px;
+    }
+    to{
+        opacity: 1;
+        width: 100px;
+        height: 100px;
+    }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+body{
+
+h1{
+   text-align: center;
+   margin-top: 60px;
+   font-family: "DancingScript-Regular";
+   color: #380D16;
+   font-size: 60px;
+}
+.hero{
+    background-image: url("https://static.wixstatic.com/media/c837a6_a46e16195b9b4c4e93906949c09264f5~mv2.jpg/v1/fill/w_1224,h_545,al_c,q_85,enc_avif,quality_auto/46dc18_0998a8ce1f34483cbe31aec42ff6108f~mv2%201.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+    padding: 23px;
+    .circle{
+        width: 100px;
+        height: 100px;
+        background-color: white;
+        border-radius: 50%;
+        z-index: 2;
+        rotate: 330deg;
+        padding: 16px;
+        animation-name: appear;
+        animation-duration: 2s;
+        animation-delay: 1s;
+        animation-iteration-count: infinite;
+        h3{
+            text-align: center;
+            color: #380D16;
+            font-family: "Arial Unicode";
+            font-size: 16px;
+        }
+    }
+}
+.homet{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+    margin-top: 13px;
+   
+    h2{
+ font-family: "SourceCodePro-ExtraLightItalic";
+}
+   h3{
+    font-family: "DancingScript-Regular";
+   }
+   p{
+    font-weight: 100;
+   }
+    }
+    .cards{
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        align-items: center;
+        margin-top: 22px;
+         animation: rise-in linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+        img{
+            width: 200px;
+            height: 200px;
+        }
+    }
+    .more{
+        width: 180px;
+        height: 50px;
+        margin: auto;
+        background-color: #380D16;
+        margin-top: 20px;
+        a{
+            color: white;
+            text-decoration: none;
+            position: relative;
+            top: 15px;
+            left: 46px;
+            font-size: 18px;
+            font-weight: 100;
+            font-family: "ComicNeue-Light";
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+    .fresh{
+        background-image: url("https://static.wixstatic.com/media/c837a6_eb7f2577f4114fc19ec089b0fef864c6~mv2.jpeg/v1/fill/w_640,h_710,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/c837a6_eb7f2577f4114fc19ec089b0fef864c6~mv2.jpeg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        height: 400px;
+        margin-top: 20px;
+        .cuisine{
+            width: 70%;
+            height: 70%;
+            background-color: #FAF8F1;
+            position: relative;
+            top: 20%;
+            left: 10%;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            h2{
+                font-size: 19px;
+                font-family: "ComicNeue-Light";
+                text-align: center;
+            }
+            p{
+                font-weight: 100;
+            }
+            .laware{
+                width: 200px;
+                height: 60px;
+                background-color: #380D16;
+                margin: auto;
+                a{
+                 position: relative;
+                 top: 20px;
+                 left: 60px;
+                 text-decoration: none;
+                 color: #FAF8F1;
+                 &:hover{
+                    text-decoration: underline;
+                 }
+                }
+            }
+        }
+    }
+ .teibli{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+    p{
+        font-size: 19px;
+    }
+ }
+.reservation-form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    width: 85%;
+    margin: 50px auto;
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 10px;
+
+        label {
+            font-size: 19px;
+            font-family: "Arial Unicode";
+        }
+
+        select,
+        input {
+            width: 100%;
+            height: 48px;
+            padding: 0 12px;
+            border: 1px solid #ccc;
+            background: white;
+            font-size: 14px;
+        }
+    }
+
+    .find-table {
+        height: 48px;
+        padding: 0 20px;
+        background: #4b193b;
+        color: white;
+        border: none;
+        cursor: pointer;
+        &:hover{
+            text-decoration: underline;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .reservation-form {
+        flex-direction: column;
+        align-items: stretch;
+        width: 90%;
+
+        .form-group,
+        .find-table {
+            width: 100%;
+        }
+    }
+}
+
+   }
+   @media (min-width: 768px) {
+    body{
+        .homet{
+            font-size: 150%;
+        }
+        .cards{
+            
+
+            
+            img{
+                width: 300px;
+                height: 300px;
+            }
+          .more{
+            width: 230px;
+            height: 70px;
+          }
+        }
+        .fresh{
+            .cuisine{
+                font-size: 130%;
+                .laware{
+                    width: 260px;
+                }
+            }
+            
+            
+        }
+        .teibli{
+            p{
+                font-size: 140%;
+            }
+        }
+    }
+   }
+   @media (min-width: 1024px){
+    body{
+        h1{
+            font-size: 1050%;
+        }
+        .hero{
+            height: 800px;
+        }
+        .cards{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+        }
+        .fresh{
+            height: 600px;
+            .cuisine{
+                h2{
+                    font-size: 38px;
+                }
+                font-size: 200%;
+                .laware{
+                    width: 330px;
+                    height: 80px;
+                }
+            }
+        }
+        .teibli{
+            p{
+                font-size: 200%;
+            }
+        }
+    }
+   }
+   

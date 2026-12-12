@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "SourceCodePro-ExtraLightItalic";
+  src: url("./fonts/SourceCodePro-ExtraLightItalic.ttf");
+}
+@font-face {
+  font-family: "Arial Unicode";
+  src: url(./fonts/Arial\ Unicode.ttf);
+}
+@font-face {
+  font-family: "DancingScript-Regular";
+  src: url(./fonts/DancingScript-Regular.ttf);
+}
+@font-face {
+  font-family: "ComicNeue-Light";
+  src: url(./fonts/ComicNeue-Light.ttf);
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .element {
+    animation: none;
+  }
+}
+body {
+  background-color: #FAF8F1;
+}
+body header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+body header nav {
+  display: none;
+}
+body header .login {
+  display: none;
+}
+body header h2 {
+  font-family: "SourceCodePro-ExtraLightItalic";
+  font-size: 19px;
+}
+body header .burger-bar {
+  width: 30px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 30px;
+}
+body header .burger-bar div {
+  background-color: #380D16;
+  width: 100%;
+  height: 2px;
+}
+body header .mobile-panel {
+  display: none;
+}
+body header .mobile-panel.is-open {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: white;
+  padding: 24px;
+}
+body header .mobile-panel nav {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: auto 0;
+}
+body header .mobile-panel a {
+  color: #111;
+  font-size: 24px;
+  text-decoration: none;
+}
+body header .close-menu {
+  align-self: flex-end;
+  border: 0;
+  background: none;
+  font-size: 36px;
+  cursor: pointer;
+}
+body header body.menu-open {
+  overflow: hidden;
+}
+body footer {
+  width: 100%;
+  height: 400px;
+  background-color: #380D16;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  color: #FAF8F1;
+  text-align: center;
+  margin: auto;
+}
+body footer .address {
+  order: 2;
+}
+body footer .address a {
+  color: #B8959C;
+}
+body footer .opening {
+  order: 1;
+}
+body footer .opening h3 {
+  font-family: "ComicNeue-Light";
+  font-weight: 900;
+}
+body footer .opening .icons .fa-brands {
+  font-size: 25px;
+}
+body footer .us {
+  order: 3;
+}
+body footer .us h2 {
+  font-family: "ComicNeue-Light";
+}
+body footer .us p {
+  color: #B8959C;
+}
+body footer .us p span {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  body header {
+    padding: 24px;
+  }
+  body header h2 {
+    font-size: 30px;
+  }
+  body header .burger-bar {
+    width: 40px;
+    height: 50px;
+    gap: 5px;
+  }
+  body header nav {
+    display: none;
+  }
+  body header .login {
+    display: none;
+  }
+  body footer {
+    height: 500px;
+    font-size: 170%;
+  }
+}
+@media (min-width: 1024px) {
+  body header .burger-bar {
+    display: none;
+  }
+  body header .login {
+    display: flex;
+    gap: 19px;
+    align-items: center;
+  }
+  body header .login .fa-solid {
+    font-size: 29px;
+  }
+  body header .login a {
+    text-decoration: none;
+    color: #380D16;
+    font-size: 18px;
+    font-family: "Arial Unicode";
+  }
+  body header .login a:hover {
+    color: #B8959C;
+  }
+  body header .login .online {
+    border: 1px solid black;
+    background-color: #EEECE5;
+    padding: 10px;
+  }
+  body header .login .online a:hover {
+    text-decoration: underline;
+    color: #380D16;
+  }
+  body header nav {
+    display: flex;
+  }
+  body header nav ul {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+  }
+  body header nav ul a {
+    text-decoration: none;
+    color: #380D16;
+    font-family: "Arial Unicode";
+    font-size: 17px;
+  }
+  body header nav ul a:hover {
+    text-decoration: underline;
+  }
+  body footer {
+    height: 500px;
+    font-size: 150%;
+    display: flex;
+    flex-direction: row;
+    padding-top: 100px;
+    gap: 20px;
+    justify-content: center;
+    gap: 63px;
+  }
+  body footer .address {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  body footer .address p {
+    width: 270px;
+  }
+  body footer .opening {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    order: 2;
+  }
+  body footer .opening h3 {
+    font-size: 50px;
+  }
+  body footer .opening p {
+    width: 260px;
+  }
+  body footer .opening .icons .fa-brands {
+    font-size: 160%;
+    gap: 150%;
+  }
+  body footer .us {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}/*# sourceMappingURL=style.css.map */

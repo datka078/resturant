@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body p {
+  margin-left: 4%;
+  font-family: "Arial Unicode";
+}
+body p a {
+  text-decoration: none;
+  color: #240D12;
+}
+body p a:hover {
+  color: rgb(98, 95, 92);
+}
+body .event-page {
+  width: 100%;
+  padding: 45px 25px;
+  background: #eeeae2;
+  color: #30252a;
+}
+body .event-page .event-card {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #f8f6ef;
+  border: 1px solid #d8d0c7;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+body .event-page .event-hero,
+body .event-page .about-experience,
+body .event-page .reservation-section {
+  width: 100%;
+}
+body .event-page .event-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  padding-bottom: 70px;
+}
+body .event-page .event-image {
+  width: 100%;
+  height: 520px;
+}
+body .event-page .event-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body .event-page .event-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+body .event-page .event-info h1 {
+  max-width: 500px;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+body .event-page .section-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #927c70;
+}
+body .event-page .event-description {
+  max-width: 480px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #6b6260;
+}
+body .event-page .event-details {
+  width: 100%;
+  border-collapse: collapse;
+}
+body .event-page .event-details td {
+  width: 50%;
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: center;
+}
+body .event-page .event-details td span {
+  display: block;
+  margin-bottom: 8px;
+}
+body .event-page .event-details td p {
+  margin: 0;
+}
+body .event-page .about-experience {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  padding: 65px 0;
+  border-top: 1px solid #d8d0c7;
+}
+body .event-page .section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+body .event-page .section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+body .event-page .about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body .event-page .about-content p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #625a56;
+}
+body .event-page .reservation-section {
+  padding: 60px 0;
+  border-top: 1px solid #d8d0c7;
+}
+body .event-page .reservation-section > p {
+  margin: 22px 0 25px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #625a56;
+}
+body .event-page .reserve-button {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #381d29;
+  color: #f8f6ef;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+body .event-page .reserve-button:hover {
+  background: #684653;
+}
+body .event-page .opening-hours {
+  margin: 0 -40px -40px;
+  padding: 45px 40px;
+  background: #381d29;
+  color: #f8f6ef;
+  text-align: center;
+}
+body .event-page .opening-hours h2 {
+  margin-bottom: 30px;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+}
+body .event-page .hours-content {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+body .event-page .hours-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+body .event-page .hours-item span {
+  font-size: 14px;
+  color: #d4c4c9;
+}
+body .event-page .hours-item p {
+  font-size: 15px;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  body .event-page {
+    padding: 30px 18px;
+  }
+  body .event-page .event-card {
+    padding: 30px;
+  }
+  body .event-page .event-hero {
+    gap: 30px;
+  }
+  body .event-page .event-image {
+    height: 420px;
+  }
+  body .event-page .event-info h1 {
+    font-size: 37px;
+  }
+  body .event-page .event-description {
+    font-size: 14px;
+  }
+  body .event-page .detail {
+    min-height: 75px;
+  }
+  body .event-page .detail p {
+    font-size: 13px;
+  }
+  body .event-page .about-experience {
+    gap: 35px;
+  }
+  body .event-page .section-heading h2 {
+    font-size: 34px;
+  }
+  body .event-page .about-content p {
+    font-size: 14px;
+  }
+  body .event-page .opening-hours {
+    margin: 0 -30px -30px;
+  }
+}
+@media (max-width: 767px) {
+  body .event-page {
+    padding: 15px 10px;
+  }
+  body .event-page .event-card {
+    padding: 18px;
+  }
+  body .event-page .event-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-bottom: 45px;
+  }
+  body .event-page .event-image {
+    height: 230px;
+  }
+  body .event-page .event-info {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    gap: 17px;
+  }
+  body .event-page .event-info h1 {
+    font-size: 34px;
+  }
+  body .event-page .event-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  body .event-page .event-details {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  body .event-page .detail {
+    min-height: 68px;
+    padding: 10px 5px;
+    gap: 6px;
+  }
+  body .event-page .detail span {
+    font-size: 11px;
+  }
+  body .event-page .detail p {
+    font-size: 12px;
+  }
+  body .event-page .about-experience {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 40px 0;
+  }
+  body .event-page .section-heading h2 {
+    font-size: 31px;
+  }
+  body .event-page .about-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  body .event-page .reservation-section {
+    padding: 40px 0;
+  }
+  body .event-page .reservation-section > p {
+    font-size: 14px;
+  }
+  body .event-page .opening-hours {
+    margin: 0 -18px -18px;
+    padding: 35px 20px;
+  }
+  body .event-page .opening-hours h2 {
+    font-size: 28px;
+  }
+  body .event-page .hours-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  body .event-page .hours-item p {
+    font-size: 14px;
+  }
+}/*# sourceMappingURL=bookf.css.map */

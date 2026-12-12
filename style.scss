@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    
+
+@font-face {
+    font-family: "SourceCodePro-ExtraLightItalic";
+    src: url("./fonts/SourceCodePro-ExtraLightItalic.ttf");
+}
+@font-face{
+    font-family: "Arial Unicode";
+    src: url(./fonts/Arial\ Unicode.ttf);
+}
+@font-face {
+    font-family: "DancingScript-Regular";
+    src: url(./fonts/DancingScript-Regular.ttf);
+}
+ @font-face {
+    font-family: "ComicNeue-Light";
+    src: url(./fonts/ComicNeue-Light.ttf);
+ }
+ 
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .element {
+    animation: none;
+  }
+}
+    
+body{
+    background-color: #FAF8F1;
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+     nav{
+        display: none;
+     }
+     .login{
+                display: none;
+            }
+    h2{
+        font-family: "SourceCodePro-ExtraLightItalic";
+        font-size: 19px;
+    }
+    .burger-bar{
+        width: 30px;
+        height: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 30px;
+        div{
+         background-color: #380D16;
+         width: 100%;
+         height: 2px;
+        }
+        
+    }
+    .mobile-panel {
+  display: none;
+}
+
+
+  .mobile-panel.is-open {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: white;
+    padding: 24px;
+  }
+
+  .mobile-panel nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: auto 0;
+  }
+
+  .mobile-panel a {
+    color: #111;
+    font-size: 24px;
+    text-decoration: none;
+  }
+
+  .close-menu {
+    align-self: flex-end;
+    border: 0;
+    background: none;
+    font-size: 36px;
+    cursor: pointer;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+
+
+}
+footer{
+    width: 100%;
+    height: 400px;
+    background-color: #380D16;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    color: #FAF8F1;
+    text-align: center;
+    margin: auto;
+    .address{
+        order: 2;
+
+        a{
+            color: #B8959C;
+        }
+    }
+    .opening{
+        order: 1;
+       h3{
+        font-family:"ComicNeue-Light" ;
+        font-weight: 900;
+       }
+       .icons{
+         .fa-brands{
+            font-size: 25px;
+         }
+       }
+
+    }
+    .us{
+        order: 3;
+        h2{
+            font-family:"ComicNeue-Light"
+        }
+        p{
+            color: #B8959C;
+            span{
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+}
+@media (min-width: 768px) and (max-width:1024px){
+    body{
+        header{
+            padding: 24px;
+            h2{
+                font-size: 30px;
+            }
+            .burger-bar{
+                width: 40px;
+                height: 50px;
+                gap: 5px;
+            }
+            nav{
+                display: none;
+            }
+            .login{
+                display: none;
+            }
+        }
+        footer{
+            height: 500px;
+            font-size: 170%;
+        }
+    }
+}
+@media (min-width:1024px){
+    body{
+        header{
+         .burger-bar{
+            display: none;
+         }
+         .login{
+                display: flex;
+                gap: 19px;
+                align-items: center;
+                .fa-solid{
+                    font-size: 29px;
+                }
+                a{
+                    text-decoration: none;
+                    color: #380D16;
+                    font-size: 18px;
+                    font-family: "Arial Unicode";
+                    &:hover{
+                        color: #B8959C;
+                    }
+                }
+                .online{
+                    border: 1px solid black ;
+                    background-color: #EEECE5;
+                    padding: 10px;
+                    a{
+                        &:hover{
+                            text-decoration: underline;
+                            color: #380D16;
+                        }
+                    }
+                }
+            }
+         nav{
+            display: flex;
+            ul{
+                display: flex;
+                gap: 18px;
+                list-style: none;
+                a{
+                    text-decoration: none;
+                    color: #380D16;
+                    font-family: "Arial Unicode";
+                    font-size: 17px;
+                    &:hover{
+                        text-decoration: underline;
+                    }
+                }
+            }
+         }
+        }
+        footer{
+            height: 500px;
+            font-size: 150%;
+            display: flex;
+            flex-direction: row;
+            padding-top: 100px;
+            gap: 20px;
+            justify-content: center;
+            gap: 63px;
+            .address{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                p{
+                    width: 270px;
+                }
+            }
+            .opening{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                order: 2;
+                h3{
+                    font-size: 50px;
+                }
+                p{
+                    width: 260px;
+                }
+                .icons{
+                    .fa-brands{
+                        font-size: 160%;
+                        gap: 150%;
+                    }
+                }
+            }
+            .us{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    }
+   }

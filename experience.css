@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body p {
+  margin-left: 4%;
+  font-family: "Arial Unicode";
+}
+body p a {
+  text-decoration: none;
+  color: #240D12;
+}
+body p a:hover {
+  color: rgb(98, 95, 92);
+}
+body .ex {
+  text-align: center;
+  font-size: 40px;
+  font-family: "Arial Unicode";
+  color: #380D16;
+  font-weight: 100;
+}
+body .qardebi {
+  margin-top: 40px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+body .qardebi .qardi {
+  border: 1px solid #D9D8D6;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  background-color: #FAF8F1;
+  width: 280px;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  padding-bottom: 8px;
+  text-align: center;
+}
+body .qardebi .qardi div {
+  width: 100%;
+  height: 300px;
+}
+body .qardebi .qardi div img {
+  width: 100%;
+  height: 300px;
+}
+body .qardebi .qardi h3 {
+  font-family: "Arial Unicode";
+  color: #380D16;
+  font-size: 23px;
+}
+body .qardebi .qardi h4 {
+  font-family: "Arial Unicode";
+  color: #380D16;
+  font-size: 16px;
+}
+body .qardebi .qardi p {
+  width: 200px;
+  color: #380D16;
+  font-size: 16px;
+}
+body .qardebi .qardi .r {
+  background-color: #380D16;
+  width: 140px;
+  height: 40px;
+  padding: 10px;
+}
+body .qardebi .qardi .r a {
+  color: #FAF8F1;
+  text-decoration: none;
+  font-family: "Arial Unicode";
+}
+body .qardebi .qardi .r a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  body .qardebi {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 630px;
+  }
+  body .qardebi .qardi {
+    width: 310px;
+  }
+}
+@media (min-width: 1024px) {
+  body .qardebi {
+    gap: 18px;
+  }
+  body .qardebi .qardi {
+    width: 350px;
+  }
+}/*# sourceMappingURL=experience.css.map */

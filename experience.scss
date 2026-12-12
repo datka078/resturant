@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    p{
+        margin-left:4%;
+        font-family: "Arial Unicode";
+
+        a{
+            text-decoration: none;
+            color: #240D12;
+            &:hover{
+                color: rgb(98, 95, 92);
+            }
+        }
+       
+    }
+    .ex{
+     text-align: center;
+     font-size: 40px;
+     font-family: "Arial Unicode";
+     color: #380D16;
+     font-weight: 100;
+    }
+    .qardebi{
+        margin-top: 40px;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 40px;
+        .qardi{
+            border: 1px solid #D9D8D6;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            background-color: #FAF8F1;
+            width: 280px;
+            height:100%;
+            justify-content: center;
+            align-items: center;
+            padding: 4px;
+            padding-bottom: 8px;
+            text-align: center;
+            div{
+                width: 100%;
+                height: 300px;
+                img{
+                    width:100%;
+                    height: 300px;
+                }
+            }
+            h3{
+                font-family: "Arial Unicode";
+                color: #380D16;
+                font-size: 23px;
+            }
+            h4{
+                font-family: "Arial Unicode";
+                color: #380D16;
+                font-size: 16px;
+            }
+            p{
+                width: 200px;
+                color: #380D16;
+                font-size: 16px;
+            }
+            .r{
+                background-color: #380D16;
+                width: 140px;
+                height: 40px;
+                padding: 10px;
+                a{
+                   color: #FAF8F1;
+                   text-decoration: none;
+                   font-family: "Arial Unicode";
+                   &:hover{
+                    text-decoration: underline;
+                   }
+                }
+            }
+        }
+    }
+}
+@media(min-width:768px){
+    body{
+        .qardebi{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            height: 630px;
+            .qardi{
+                width: 310px;
+            }
+        }
+    }
+}
+@media (min-width:1024px){
+    body{
+        .qardebi{
+            gap: 18px;
+            .qardi{
+                width: 350px;
+            }
+        }
+    }
+}

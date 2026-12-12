@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    .shesavsebi{
+        background-image: url("https://static.wixstatic.com/media/11062b_f8473c34d8cc49458899e29d06551292~mv2.jpg/v1/fill/w_2749,h_1720,fp_0.50_0.50,q_90,enc_auto/Modern%20Restaurant%20Interior.jpg");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 100%;
+        height: 1000px;
+        padding: 123px 23px;
+        $ink: #2b2b2b;
+$line: #4a4a4a;
+$area: #c9cbc2;
+$btn: #3a2c3c;
+$btn-text: #f1ecde;
+$mono: "Courier New", "Space Mono", "DM Mono", monospace;
+
+$desktop: 768px;
+
+@mixin desktop {
+  @media (min-width: $desktop) {
+    @content;
+  }
+}
+
+@mixin underline-input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1.5px solid $line;
+  font-size: 16px;
+  color: $ink;
+  outline: none;
+  border-radius: 0;
+
+  &:focus {
+    border-bottom-color: #000;
+  }
+}
+
+form {
+  width: 100%;
+  max-width: 660px;
+  max-height: 1400px;
+  margin: 0 auto;
+  background-color: #FAF8F1;
+  padding: 15px ;
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .row {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+
+    @include desktop {
+      flex-direction: row;
+      gap: 32px;
+    }
+  }
+
+  .field {
+    flex: 1;
+    margin-bottom: 26px;
+
+    @include desktop {
+      margin-bottom: 30px;
+    }
+
+    .lbl {
+      display: block;
+      font-family: $mono;
+      font-size: 15px;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+
+      @include desktop {
+        font-size: 16px;
+      }
+
+      .req {
+        margin-left: 2px;
+      }
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      @include underline-input;
+      height: 38px;
+      background: transparent;
+
+      @include desktop {
+        height: 42px;
+      }
+      &:hover{
+        background-color: lightgray;
+        transition: all 0.3s ease
+      }
+    }
+
+    textarea {
+      @include underline-input;
+      height: 96px;
+      background: $area;
+      font-family: inherit;
+      padding: 8px 10px;
+      resize: vertical;
+      margin-top: 6px;
+
+      @include desktop {
+        height: 130px;
+      }
+    }
+  }
+
+  .check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 6px 0 22px;
+    font-size: 13px;
+    line-height: 1.35;
+    cursor: pointer;
+
+    @include desktop {
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    input {
+      appearance: none;
+      -webkit-appearance: none;
+      flex: 0 0 14px;
+      width: 14px;
+      height: 14px;
+      border: 1.5px solid $line;
+      background: transparent;
+      margin-top: 2px;
+      cursor: pointer;
+      position: relative;
+
+      &:checked::after {
+        content: "";
+        position: absolute;
+        left: 3px;
+        top: 0;
+        width: 4px;
+        height: 8px;
+        border: solid $ink;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  .submit {
+    display: block;
+    width: 100%;
+    height: 44px;
+    border: 0;
+    background: $btn;
+    color: $btn-text;
+    font-family: $mono;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    @include desktop {
+      height: 48px;
+      font-size: 16px;
+    }
+
+    &:hover {
+      opacity: 0.88;
+    }
+  }
+}
+    }
+  .mepi{
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top:18px;
+    margin-bottom: 12px;
+    gap: 18px;
+
+    .come{
+     font-size: 20px;
+    
+    h2{
+        font-family: "DancingScript-Regular";
+        color: #380D16;
+    }
+    p{
+        font-family: "Arial Unicode";
+        color:#380D16;
+    }
+}
+    .map{
+        width: 300px;
+        border-radius: 5%;
+    }
+  }
+}
+@media (min-width:768px) {
+    body{
+        .mepi{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 12px;
+            .come{
+                font-size: 150%;
+            }
+        }
+    }
+}
+@media (min-width:1024px) {
+    body{
+        .mepi{
+         padding: 30px;
+        display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 18px;
+        .come{
+            font-size: 200%;
+            width: 73%;
+        }
+        .map{
+            width: 800px;
+        }
+    }
+    }
+}
